@@ -1,0 +1,3 @@
+Welcome to the SALTS wiki!
+
+![](https://dsfhwn81ohuli.cloudfront.net/MABR2Ttrg50/1/thumbnail.png?Expires=1442192400&Signature=s8E7rUDT-FVXxU65PXZwHOZkNqekSnEi6oCY2PMNBQ62eOvF3qMV46iAtuUU5Ppa2-JE8vs8HDHw0WtSpTNSVZcy-2iC3luRz2He37bNgg5uDkYTMVPB3pznxmdygp4dWJmcQ2GKr5hTw98P2zAKOF4vUFwRhUCCuvImSgeMN-x0C57eKfiMepphnmL4QA7cESAVL~qcArY~aLWjx5gxFtYpLLDXBq3BI4OfclhLcWNZTBXsAe-xK9z2dQrIWiThCR7spHYf1HvGyjE~PM8VBmt~RjtwAc2fkUqULC0FqtprKYwznXWLAZpatvFhLfH3bfSH21lGlYffDopB~REduQ__&Key-Pair-Id=APKAI6F2W6P23R2UF5NQ)
