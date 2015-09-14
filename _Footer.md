@@ -1,1 +1,1 @@
-Developed by tknorris!
+Visit [TVADDONS](https://forums.tvaddons.ag) for additional support.
