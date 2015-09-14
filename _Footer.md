@@ -1,1 +1,1 @@
-Visit [TVADDONS](https://forums.tvaddons.ag) for additional support.
+Visit [TVADDONS](https://forums.tvaddons.ag) for support.
